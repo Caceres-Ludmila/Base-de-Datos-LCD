@@ -30,3 +30,5 @@ El contenido de este repositorio permite la replica de la base de datos presenta
 * Golchtein, Lucas
 
 # Aclaraciones
+SUBE: Sistema Único de Boleto Electrónico de Argentina.
+Este repositorio fue realizado con fines unicamente académicos.
