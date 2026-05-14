@@ -4,10 +4,10 @@ Este repositorio contiene el trabajo práctico integrador de la materia Lenguaje
 # Título del Trabajo
 Base de Datos Relacional del Sistema SUBE
 
-# Descrición 
+# Descripción 
 El principal motivo de este trabajo fue construir desde cero una base de datos relacional, utilizando un diagrama de Entidad-Relacion para diseñar su estructura y la plataforma Supabase, la cual utiliza PostgreSQL como motor de base de datos relacional.
 
-Además, el trabajo  contiene de carga de **datos sintéticos** y automatizaciones, entre los que se encuentran **Functions** y  **Stored Procedures**, particularmente **Triggers**.
+Además, el trabajo  contiene carga de **datos sintéticos** y automatizaciones, entre los que se encuentran **Functions** y  **Stored Procedures**, particularmente **Triggers**.
 
 # Contenido del Repositorio
 El contenido de este repositorio permite la replica de la base de datos presentada.
@@ -31,4 +31,6 @@ El contenido de este repositorio permite la replica de la base de datos presenta
 
 # Aclaraciones
 SUBE: Sistema Único de Boleto Electrónico de Argentina.
+
+
 Este repositorio fue realizado con fines unicamente académicos.
